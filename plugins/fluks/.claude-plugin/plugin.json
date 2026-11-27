@@ -1,0 +1,25 @@
+{
+  "name": "fluks",
+  "version": "1.1.0",
+  "description": "Connects Claude to your Fluks restaurant or bar data through the read-only Fluks connector. Adds a glossary that maps an owner's words in English, Romanian and Russian to Fluks terms and tools, and a method to check recipes, goods, packages, supplier invoices, costs and stock counts for errors, within the areas the Owner allows.",
+  "author": {
+    "name": "Fluks",
+    "url": "https://fluks.md"
+  },
+  "homepage": "https://fluks.md",
+  "license": "MIT",
+  "keywords": [
+    "fluks",
+    "restaurant",
+    "bar",
+    "horeca",
+    "point of sale",
+    "food cost",
+    "recipes",
+    "inventory",
+    "supplier invoices",
+    "mcp"
+  ],
+  "icon": "./assets/icon-1024.png",
+  "privacyPolicyUrl": "https://fluks.md/en/privacy/"
+}

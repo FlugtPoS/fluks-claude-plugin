@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fluks": {
+      "type": "http",
+      "url": "https://fluks.md/api/mcp"
+    }
+  }
+}

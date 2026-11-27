@@ -1,0 +1,17 @@
+{
+  "name": "fluks",
+  "owner": {
+    "name": "Fluks",
+    "url": "https://fluks.md"
+  },
+  "metadata": {
+    "description": "Official Fluks plugins for Claude."
+  },
+  "plugins": [
+    {
+      "name": "fluks",
+      "source": "./plugins/fluks",
+      "description": "Connects Claude to your Fluks restaurant or bar data (read-only) and adds skills for the owner's vocabulary and for checking recipes, goods, invoices, costs and stock counts for errors."
+    }
+  ]
+}
