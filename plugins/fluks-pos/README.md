@@ -20,7 +20,7 @@ In Claude Code:
 
 ```
 /plugin marketplace add FlugtPoS/fluks-claude-plugin
-/plugin install fluks@fluks
+/plugin install fluks-pos@fluks-pos
 ```
 
 The plugin adds the Fluks connector (`https://fluks.md/api/mcp`) and the skills below.
