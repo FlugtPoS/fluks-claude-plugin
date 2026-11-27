@@ -1,5 +1,6 @@
 {
   "name": "fluks-pos",
+  "displayName": "Fluks",
   "version": "1.1.0",
   "description": "Connects Claude to your Fluks restaurant or bar data through the read-only Fluks connector. Adds a glossary that maps an owner's words in English, Romanian and Russian to Fluks terms and tools, and a method to check recipes, goods, packages, supplier invoices, costs and stock counts for errors, within the areas the Owner allows.",
   "author": {
