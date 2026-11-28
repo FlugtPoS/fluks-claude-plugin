@@ -58,6 +58,6 @@ Permissions.
 
 ## Changes
 
-The Fluks connector only reads. Changes such as a price change (modificare de preț / изменение цены), a write-off, an
-invoice draft or a recipe or package fix go through the separate Fluks Actions connector, if the person has added it:
-Fluks returns a preview and nothing changes until the person confirms it in the chat.
+The Fluks connector reads by default. When the Owner allows changes, the same connector also offers change tools for a
+price change (modificare de preț / изменение цены), a write-off, an invoice draft or a recipe or package fix: Fluks
+returns a preview and nothing changes until the person confirms it in the chat.

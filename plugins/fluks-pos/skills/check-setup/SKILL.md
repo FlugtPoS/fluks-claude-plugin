@@ -107,8 +107,8 @@ says so: areas skipped for permissions (and where to turn them on), goods in `go
 
 ## 7. Fixing what was found
 
-The Fluks connector only reads. If the person has also connected Fluks Actions (tools such as `propose_recipe_edit`,
+The Fluks connector reads by default. If its tool list also has the change tools (such as `propose_recipe_edit`,
 `propose_packaging_edit`, `propose_price_change`, `propose_writeoff`, `propose_invoice_draft`, `propose_menu_edit`)
 and asks for a fix, propose it with the ids from the findings. Show the preview Fluks returns, every change with its
 before and after values, and call `confirm_change` only after the person confirms that preview in the chat. A change is
-applied only when `confirm_change` succeeds. Without Fluks Actions, say what to fix and on which Fluks page.
+applied only when `confirm_change` succeeds. Without the change tools, say what to fix and on which Fluks page.

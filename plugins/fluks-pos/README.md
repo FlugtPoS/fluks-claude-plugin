@@ -37,18 +37,18 @@ The skills hold no organization data. Every figure comes from the connector.
 ## What the connector can read
 
 The connector reads only your own organization, with your own Fluks role: if your role cannot open a page, Claude cannot
-read it either. It cannot change anything. The Owner of your organization chooses which areas AI apps may read, in Fluks
+read it either. By default it only reads. The Owner of your organization chooses which areas AI apps may read, in Fluks
 under Integrations → Claude → Permissions; some areas, such as receipts, reservations and staff hours, are off until the
 Owner turns them on. Some data is never read, whatever the settings: phone numbers and emails, ID numbers, passwords and
 PINs, card details and bank accounts, guest names, and free-text notes.
 
 ## Making changes (optional)
 
-To let Claude propose changes, such as sale prices, write-offs, supplier invoice drafts, recipe and package fixes or menu
-changes, add a second custom connector in Claude with the address `https://fluks.md/api/mcp/actions` (Fluks Actions).
-It must be switched on for your organization by Fluks support, and the Owner decides which roles may use it. Every change
-is shown as a preview first, nothing changes until you confirm it in the chat, and an applied change can be undone
-unless the record was changed or used since. This plugin does not add that connector for you.
+The same connector can also propose changes, such as sale prices, write-offs, supplier invoice drafts, recipe and
+package fixes or menu changes, when the Owner turns on "Allow the AI to make changes" in Fluks (Integrations → Claude →
+Permissions) and sets Change for the areas allowed. A connection gets its rights when you press Allow, so connect again
+after changes are turned on. Every change is shown as a preview first, nothing changes until you confirm it in the chat,
+and an applied change can be undone in Change history unless the record was changed or used since.
 
 ## Privacy and support
 
