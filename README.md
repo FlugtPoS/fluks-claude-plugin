@@ -1,7 +1,7 @@
 # Fluks plugin for Claude
 
 The official [Fluks](https://fluks.md) plugin marketplace for Claude. It holds one plugin, `fluks-pos`, which connects
-Claude to your restaurant or bar data in Fluks through the read-only Fluks connector and adds skills for checking
+Claude to your restaurant or bar data in Fluks through the FluksPOS connector and adds skills for checking
 your setup and understanding an owner's vocabulary in English, Romanian and Russian.
 
 ## Install in Claude Code

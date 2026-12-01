@@ -1,7 +1,7 @@
 # Fluks plugin for Claude
 
 Fluks is a back office for restaurants and bars: point of sale, menu and recipes, stock, supplier invoices and reports.
-This plugin connects Claude to your own Fluks data through the read-only Fluks connector and adds two skills that help
+This plugin connects Claude to your own Fluks data through the FluksPOS connector and adds two skills that help
 Claude understand an owner's words and check setup data for mistakes.
 
 ## What you need

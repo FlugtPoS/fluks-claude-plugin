@@ -1,8 +1,8 @@
 {
   "name": "fluks-pos",
   "displayName": "FluksPOS",
-  "version": "1.2.0",
-  "description": "Connects Claude to your Fluks restaurant or bar data through the read-only Fluks connector. Adds a glossary that maps an owner's words in English, Romanian and Russian to Fluks terms and tools, and a method to check recipes, goods, packages, supplier invoices, costs and stock counts for errors, within the areas the Owner allows.",
+  "version": "1.3.0",
+  "description": "Connects Claude to your Fluks restaurant or bar data through the FluksPOS connector, listed in the Claude directory. Claude reads only what your Fluks role and the Owner's AI permissions allow, and can propose changes such as prices, recipe fixes, write-offs, invoice drafts, SKUs and barcodes, which apply only after you confirm them in the chat. Adds a glossary that maps an owner's words in English, Romanian and Russian to Fluks terms and tools, and a method to check recipes, goods, packages, supplier invoices, costs and stock counts for errors.",
   "author": {
     "name": "FluksPOS",
     "url": "https://fluks.md"
@@ -21,6 +21,6 @@
     "supplier invoices",
     "mcp"
   ],
-  "icon": "./assets/icon-1024.png",
+  "icon": "./icon.png",
   "privacyPolicyUrl": "https://fluks.md/en/privacy/"
 }
