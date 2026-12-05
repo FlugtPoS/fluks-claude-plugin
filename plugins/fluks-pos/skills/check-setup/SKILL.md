@@ -5,6 +5,9 @@ description: Method for checking a Fluks organization's setup and purchasing dat
 
 # Check setup and purchasing data
 
+The tools named here belong to FluksPOS, the Fluks connector in the Claude directory. If they are not available,
+say that the owner needs to add the FluksPOS connector in Claude first.
+
 `find_problems` applies fixed rules to one store and lists findings, most money first. Each result states the period,
 currency and VAT basis of its numbers, and `null` means unknown. Report only what the tools return.
 

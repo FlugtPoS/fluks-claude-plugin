@@ -5,6 +5,9 @@ description: Maps a restaurant or bar owner's own words in English, Romanian and
 
 # Owner words → Fluks terms
 
+The tools named here belong to FluksPOS, the Fluks connector in the Claude directory. If they are not available,
+say that the owner needs to add the FluksPOS connector in Claude first.
+
 `get_context` returns a `glossary` field that defines each report column and period name in data; use it for the exact
 meaning of a column. This page adds the words owners use in English, Romanian and Russian, the tool that
 answers each, and the traps.

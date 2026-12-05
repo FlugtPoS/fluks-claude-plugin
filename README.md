@@ -1,8 +1,9 @@
 # Fluks plugin for Claude
 
-The official [Fluks](https://fluks.md) plugin marketplace for Claude. It holds one plugin, `fluks-pos`, which connects
-Claude to your restaurant or bar data in Fluks through the FluksPOS connector and adds skills for checking
-your setup and understanding an owner's vocabulary in English, Romanian and Russian.
+The official [Fluks](https://fluks.md) plugin marketplace for Claude. It holds one plugin, `fluks-pos`, with two skills
+for working with your restaurant or bar data in Fluks: checking your setup for errors and understanding an owner's
+vocabulary in English, Romanian and Russian. The data itself comes from **FluksPOS**, the Fluks connector in the Claude
+directory, which you add separately.
 
 ## Install in Claude Code
 
@@ -18,15 +19,14 @@ claude plugin marketplace add FlugtPoS/fluks-claude-plugin
 claude plugin install fluks-pos@fluks-pos
 ```
 
-You need a Fluks account whose organization has the connector switched on by Fluks support, and a Claude plan that
-allows custom connectors. See the [plugin README](plugins/fluks-pos/README.md) for what the plugin does, what it can read,
-and how to add the optional connector for changes.
+You also need the FluksPOS connector and a Fluks account whose organization has it switched on. See the
+[plugin README](plugins/fluks-pos/README.md) for how to add the connector, what it can read and how changes work.
 
 ## Contents
 
 ```
 .claude-plugin/marketplace.json   the marketplace
-plugins/fluks-pos/                    the Fluks plugin: connector, skills and icons
+plugins/fluks-pos/                the Fluks plugin: skills and icon
 ```
 
 ## Support

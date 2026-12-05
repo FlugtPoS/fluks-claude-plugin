@@ -1,29 +1,37 @@
 # Fluks plugin for Claude
 
 Fluks is a back office for restaurants and bars: point of sale, menu and recipes, stock, supplier invoices and reports.
-This plugin connects Claude to your own Fluks data through the FluksPOS connector and adds two skills that help
-Claude understand an owner's words and check setup data for mistakes.
+This plugin adds two skills that help Claude understand an owner's words and check setup data for mistakes. It contains
+no connector and no code: the data comes from **FluksPOS**, the Fluks connector in the Claude directory, which you add
+separately.
 
 ## What you need
 
+- The FluksPOS connector (see Install).
 - A Fluks account whose organization has the connector switched on. It is off by default; ask Fluks support to switch it
   on ([support@fluks.md](mailto:support@fluks.md)).
-- A Claude plan that allows custom connectors. On Team and Enterprise plans, an owner of your Claude organization may
-  need to allow the connector first.
+- On Claude Team and Enterprise plans, an owner of your Claude organization may need to allow the connector first.
 
 The first time Claude uses the connector, a Fluks page opens: sign in with your Fluks account, check what it may read
 and press Allow. You can see and end every connection in Fluks, on the Integrations page (Claude card, Connected apps).
 
 ## Install
 
-In Claude Code:
+1. Add the connector. In Claude, open Settings → Connectors, find **FluksPOS** in the directory and connect it. In Claude
+   Code you can instead run:
 
-```
-/plugin marketplace add FlugtPoS/fluks-claude-plugin
-/plugin install fluks-pos@fluks-pos
-```
+   ```
+   claude mcp add --transport http fluks https://fluks.md/api/mcp
+   ```
 
-The plugin adds the Fluks connector (`https://fluks.md/api/mcp`) and the skills below.
+2. Add the plugin in Claude Code:
+
+   ```
+   /plugin marketplace add FlugtPoS/fluks-claude-plugin
+   /plugin install fluks-pos@fluks-pos
+   ```
+
+The skills use the connector's tools; without the connector they have no data to work with.
 
 ## Skills
 
@@ -32,7 +40,7 @@ The plugin adds the Fluks connector (`https://fluks.md/api/mcp`) and the skills 
 | `check-setup` | Checks recipes, goods, packages, supplier invoices, costs and stock counts for errors with the connector's `find_problems` checks (including unit slips, duplicate ingredients and archived ingredients in recipes, price jumps and duplicate invoices), reads the area itself on a broad check, ranks findings by money at stake and says where to fix each one in Fluks. It quotes exact totals and never estimates. |
 | `glossary` | Maps the words an owner uses in English, Romanian and Russian (tech card, carte tehnologică, техкарта, semi-finished product, package, write-off, stock count, supplier invoice, Z report, cost, food cost, margin, markup, VAT) to the Fluks term and the tool that answers it, and warns about traps such as cost versus price, with and without VAT, and package versus unit. |
 
-The skills hold no organization data. Every figure comes from the connector.
+The skills hold no organization data. Every figure comes from the FluksPOS connector.
 
 ## What the connector can read
 
