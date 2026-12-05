@@ -1,13 +1,11 @@
 # Fluks plugin for Claude
 
 Fluks is a back office for restaurants and bars: point of sale, menu and recipes, stock, supplier invoices and reports.
-This plugin adds two skills that help Claude understand an owner's words and check setup data for mistakes. It contains
-no connector and no code: the data comes from **FluksPOS**, the Fluks connector in the Claude directory, which you add
-separately.
+This plugin connects Claude to your own Fluks data through **FluksPOS**, the Fluks connector in the Claude directory, and
+adds two skills that help Claude understand an owner's words and check setup data for mistakes. It contains no code.
 
 ## What you need
 
-- The FluksPOS connector (see Install).
 - A Fluks account whose organization has the connector switched on. It is off by default; ask Fluks support to switch it
   on ([support@fluks.md](mailto:support@fluks.md)).
 - On Claude Team and Enterprise plans, an owner of your Claude organization may need to allow the connector first.
@@ -17,11 +15,7 @@ and press Allow. You can see and end every connection in Fluks, on the Integrati
 
 ## Install
 
-1. Add the connector. In Claude, open Settings → Connectors, find **FluksPOS** in the directory and connect it.
-
-2. Add the **FluksPOS** plugin from the Claude plugin directory.
-
-The skills use the connector's tools; without the connector they have no data to work with.
+Add the **FluksPOS** plugin from the Claude plugin directory. It brings the FluksPOS connector and the skills below.
 
 ## Skills
 

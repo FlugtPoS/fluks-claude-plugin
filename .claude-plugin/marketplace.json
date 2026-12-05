@@ -11,7 +11,7 @@
     {
       "name": "fluks-pos",
       "source": "./plugins/fluks-pos",
-      "description": "Skills for Fluks restaurant and bar data in Claude, used with the FluksPOS connector from the Claude directory: the owner's vocabulary in English, Romanian and Russian, and checks of recipes, goods, invoices, costs and stock counts for errors."
+      "description": "Connects Claude to your Fluks restaurant or bar data, with changes only after you confirm them in the chat, and adds skills for the owner's vocabulary and for checking recipes, goods, invoices, costs and stock counts for errors."
     }
   ]
 }
