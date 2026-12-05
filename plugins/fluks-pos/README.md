@@ -17,12 +17,7 @@ and press Allow. You can see and end every connection in Fluks, on the Integrati
 
 ## Install
 
-1. Add the connector. In Claude, open Settings → Connectors, find **FluksPOS** in the directory and connect it. In Claude
-   Code you can instead run:
-
-   ```
-   claude mcp add --transport http fluks https://fluks.md/api/mcp
-   ```
+1. Add the connector. In Claude, open Settings → Connectors, find **FluksPOS** in the directory and connect it.
 
 2. Add the plugin in Claude Code:
 

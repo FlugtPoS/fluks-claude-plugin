@@ -8,8 +8,7 @@ description: Maps a restaurant or bar owner's own words in English, Romanian and
 The tools named here belong to FluksPOS, the Fluks connector in the Claude directory. If they are not available,
 say that the owner needs to add the FluksPOS connector in Claude first.
 
-`get_context` returns a `glossary` field that defines each report column and period name in data; use it for the exact
-meaning of a column. This page adds the words owners use in English, Romanian and Russian, the tool that
+This page lists the words owners use in English, Romanian and Russian, the tool that
 answers each, and the traps.
 
 Answer in the owner's language. Tool columns and labels are English; translate them. Keep names of goods, menu items
@@ -52,7 +51,7 @@ Permissions.
 | --- | --- | --- | --- |
 | cost, cost price, what it costs me; cost, preț de cost, cost de producție; себестоимость | Cost: per unit for a good; for a menu item the sum of its recipe lines, without VAT | `list_goods`; `list_menu_items`; `get_recipes` | Cost is what the venue pays; price is what the guest pays. |
 | price, selling price; preț de vânzare; цена | Price: what the till charges | `list_menu_items` (price without VAT); `get_prices_and_promotions` (prices with VAT) | Say which basis you quote. |
-| food cost; food cost, procent de cost; фудкост | Food cost: cost as a share of price | `list_menu_items` (cost ÷ price without VAT); `run_report` `cost_of_goods` (sales with VAT) | The bases differ; see the `get_context` glossary. |
+| food cost; food cost, procent de cost; фудкост | Food cost: cost as a share of price | `list_menu_items` (cost ÷ price without VAT); `run_report` `cost_of_goods` (sales with VAT) | The bases differ: say which one a figure uses. |
 | margin, profit; marjă, profit; маржа, прибыль | Margin: price less cost, in money or as a share of price | `list_menu_items`; `run_report` `item_margins`, `best_margin_items` | |
 | markup; adaos, adaos comercial; наценка | Markup: price less cost as a share of cost | Not returned by any tool | Markup is not margin. Do not present a margin % as "adaos" or "наценка". Give price less cost and cost, and say the connector does not return markup. |
 | VAT, with or without VAT; TVA, cu TVA, fără TVA; НДС, с НДС, без НДС | VAT (TVA / НДС) | `find_problems` area `invoices` (`vat_mismatch`) | |
