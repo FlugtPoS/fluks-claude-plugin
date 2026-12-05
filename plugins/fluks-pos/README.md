@@ -19,12 +19,7 @@ and press Allow. You can see and end every connection in Fluks, on the Integrati
 
 1. Add the connector. In Claude, open Settings → Connectors, find **FluksPOS** in the directory and connect it.
 
-2. Add the plugin in Claude Code:
-
-   ```
-   /plugin marketplace add FlugtPoS/fluks-claude-plugin
-   /plugin install fluks-pos@fluks-pos
-   ```
+2. Add the **FluksPOS** plugin from the Claude plugin directory.
 
 The skills use the connector's tools; without the connector they have no data to work with.
 

@@ -1,7 +1,7 @@
 {
   "name": "fluks-pos",
   "displayName": "FluksPOS",
-  "version": "1.5.1",
+  "version": "1.6.0",
   "description": "Skills for working with your Fluks restaurant or bar data in Claude through FluksPOS, the Fluks connector in the Claude directory (add it separately; this plugin contains no connector or code). Adds a glossary that maps an owner's words in English, Romanian and Russian to Fluks terms and connector tools, and a method to check recipes, goods, packages, supplier invoices, costs and stock counts for errors and report them by money at stake.",
   "author": {
     "name": "FluksPOS",
