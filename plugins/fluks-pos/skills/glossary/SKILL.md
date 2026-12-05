@@ -5,8 +5,8 @@ description: Maps a restaurant or bar owner's own words in English, Romanian and
 
 # Owner words → Fluks terms
 
-`get_context` returns a `glossary` with the meaning of every report column and period name; when it and this page
-differ, the tool result is right. This page adds the words owners use in English, Romanian and Russian, the tool that
+`get_context` returns a `glossary` field that defines each report column and period name in data; use it for the exact
+meaning of a column. This page adds the words owners use in English, Romanian and Russian, the tool that
 answers each, and the traps.
 
 Answer in the owner's language. Tool columns and labels are English; translate them. Keep names of goods, menu items

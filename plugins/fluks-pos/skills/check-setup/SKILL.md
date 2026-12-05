@@ -5,8 +5,8 @@ description: Method for checking a Fluks organization's setup and purchasing dat
 
 # Check setup and purchasing data
 
-`find_problems` applies fixed rules to one store and lists findings, most money first. The connector's own instructions
-and results carry the number rules (period, currency, VAT basis, `null` is unknown). Report only what the tools return.
+`find_problems` applies fixed rules to one store and lists findings, most money first. Each result states the period,
+currency and VAT basis of its numbers, and `null` means unknown. Report only what the tools return.
 
 ## Rules that always apply
 
